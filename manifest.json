@@ -1,0 +1,21 @@
+[
+  {
+    "guid": "08d643db-becc-42e6-aef9-6c677036ddd5",
+    "name": "Language-Aware Images",
+    "description": "TMDB images in your library's language with a clean fallback to English, no more textless posters.",
+    "overview": "Drop-in replacement for the built-in TMDB image provider. Enforces a clean cascade: library language → English → (optional) textless. Within each bucket images are sorted by vote_count DESC like TMDB's own /images UI. Fixes jellyfin/jellyfin#9878 (built-in prefers textless over English fallback).",
+    "owner": "superuser404notfound",
+    "category": "Metadata",
+    "imageUrl": "",
+    "versions": [
+      {
+        "version": "0.8.1.1",
+        "changelog": "Release 0.8.1.1",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/Gurkenwasser156/jellyfin-lanugage-aware/raw/refs/heads/main/language-aware-images_0.8.1.1.zip",
+        "checksum": "5bfc43768b6d38f4b46d15987db8138a",
+        "timestamp": "2026-06-16T05:55:41Z"
+      }
+    ]
+  }
+]
